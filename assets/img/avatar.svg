@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title">
+  <title id="title">CVMOR monogram</title>
+  <rect width="240" height="240" rx="48" fill="#2f6f68"/>
+  <circle cx="120" cy="120" r="82" fill="none" stroke="#f5f2ea" stroke-width="8"/>
+  <text x="120" y="139" text-anchor="middle" fill="#f5f2ea" font-family="system-ui, sans-serif" font-size="54" font-weight="700">CM</text>
+</svg>
